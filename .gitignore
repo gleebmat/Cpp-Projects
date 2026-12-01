@@ -1,0 +1,21 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.VC.db
+*.ipch
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Build output
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+build/
+
+# VS Code
+.vscode/
